@@ -3,10 +3,18 @@
     {
       "strategy": "EMA 눌림목",
       "symbol": "BTC",
-      "price": 81403000,
-      "rsi": 50.4,
-      "time": "2026-12-02 05:00"
+      "price": 80167000,
+      "rsi": 50.23,
+      "time": "2026-12-03 01:00"
     }
   ],
-  "history": []
+  "history": [
+    {
+      "strategy": "EMA 눌림목",
+      "symbol": "BTC",
+      "price": 104850000,
+      "rsi": 55.39,
+      "time": "2026-11-02 05:00"
+    }
+  ]
 }
